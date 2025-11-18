@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- hero part's section starts here -->
+    <div class="hero_part">
+      <div class="wrapper">
+        <div class="nav_links">
+          <div class="nav_left">
+            <a href="/">
+              <img class="main_logo" src="assets/icons/mainLogo.svg" alt="" />
+            </a>
+            <a href="">
+              <img src="assets/icons/home.svg" alt="" />
+              <span>Inicio</span>
+            </a>
+            <a href="">
+              <img src="assets/icons/series.svg" alt="" />
+              <span>Series</span>
+            </a>
+            <a href="">
+              <img src="assets/icons/movie.svg" alt="" />
+              <span>Películas</span>
+            </a>
+            <a href="">
+              <img src="assets/icons/originals.svg" alt="" />
+              <span>Originales</span>
+            </a>
+          </div>
+          <div class="nav_right">
+            <a href="">
+              <img src="assets/icons/search.svg" alt="" />
+              <span>Buscar</span>
+            </a>
+            <a href="">
+              <img src="assets/icons/plus.svg" alt="" />
+              <span>Mi lista</span>
+            </a>
+            <a href="">
+              <img src="assets/icons/Avatar.svg" alt="" />
+            </a>
+          </div>
+        </div>
+        <img class="logo" src="assets/icons/logo.svg" alt="" />
+        <p class="movie_info">
+          Tras la caída del Imperio Galáctico, la anarquía se ha esparcido en la
+          Galaxia. Un pistolero solitario se abre paso por los bordes
+          exteriores, ganándose su lugar como cazarrecompensas.
+        </p>
+        <div class="btn_container">
+          <button class="play_btn">
+            <img src="assets/icons/Play_Icon.svg" alt="" /><span
+              >VER AHORA</span
+            >
+          </button>
+          <button class="info_btn">
+            <img src="assets/icons/info.svg" alt="" />
+            <span>MÁS INFORMACIÓN</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- movie section's code starts here -->
+    <div class="movie_catalogs_container">
+      <div class="movie_catalogs wrapper">
+        <h3 class="catalog_name">Lo más nuevo</h3>
+        <div class="catalog_container">
+          <img src="assets/images/row1pic1.png" alt="" />
+          <img src="assets/images/row1pic2.png" alt="" />
+          <img src="assets/images/row1pic3.png" alt="" />
+          <img src="assets/images/row1pic4.png" alt="" />
+          <img src="assets/images/row1pic5.png" alt="" />
+        </div>
+      </div>
+      <div class="movie_catalogs wrapper">
+        <h3 class="catalog_name">Series</h3>
+        <div class="catalog_container">
+          <img src="assets/images/row2pic1.png" alt="" />
+          <img src="assets/images/row2pic2.png" alt="" />
+          <img src="assets/images/row2pic3.png" alt="" />
+          <img src="assets/images/row2pic4.png" alt="" />
+          <img src="assets/images/row2pic5.png" alt="" />
+        </div>
+      </div>
+      <div class="movie_catalogs wrapper">
+        <h3 class="catalog_name">Películas</h3>
+        <div class="catalog_container">
+          <img src="assets/images/row3pic1.png" alt="" />
+          <img src="assets/images/row3pic2.png" alt="" />
+          <img src="assets/images/row3pic3.png" alt="" />
+          <img src="assets/images/row3pic4.png" alt="" />
+          <img src="assets/images/row3pic5.png" alt="" />
+        </div>
+      </div>
+      <div class="movie_catalogs wrapper">
+        <h3 class="catalog_name">Cortos</h3>
+        <div class="catalog_container">
+          <img src="assets/images/row4pic1.png" alt="" />
+          <img src="assets/images/row4pic2.png" alt="" />
+          <img src="assets/images/row4pic3.png" alt="" />
+          <img src="assets/images/row4pic4.png" alt="" />
+          <img src="assets/images/row4pic5.png" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <img src="assets/icons/mainLogo.svg" alt="" />
+      <div class="footer_links">
+        <a href="">Política de privacidad</a>
+        <a href="">Acuerdo de suscripción</a>
+        <a href="">Ayuda</a>
+        <a href="">Dispositivos compatible</a>
+        <a href="">Acerca de Disney+</a>
+        <a href="">Publicidad personalizada</a>
+      </div>
+      <p class="about_us">
+        Disney+ es un servicio por suscripción de pago, su contenido está sujeto
+        a disponibilidad. El servicio Disney+ es comercializado por Disney DTC
+        LATAM, Inc., 2400 W Alameda AVE., Burbank CA 91521.
+      </p>
+      <p class="copyright">© Disney. Todos los derechos reservados.</p>
+    </div>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script>
+      ScrollReveal().reveal(".nav_left a", {
+        delay: 200,   
+        duration: 1400,
+        origin: "top",
+        distance: "100px",
+        interval: 200,
+      });
+
+            ScrollReveal().reveal(".nav_right a", {
+        delay: 200,   
+        duration: 1400,
+        origin: "bottom",
+        distance: "100px",
+        interval: 200,
+      });
+      
+    </script>
+   
+  </body>
+</html>
